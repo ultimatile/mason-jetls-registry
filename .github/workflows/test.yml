@@ -43,10 +43,10 @@ jobs:
         if: matrix.runner == 'macos-latest'
         run: brew install yq
 
-      - name: Install yq (Windows)
+      - name: Install yq and unzip (Windows)
         if: matrix.runner == 'windows-latest'
         shell: pwsh
-        run: choco install yq -y --no-progress
+        run: choco install yq unzip -y --no-progress
 
       - name: Download and extract asset
         env:
